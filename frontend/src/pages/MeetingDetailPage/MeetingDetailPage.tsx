@@ -1,3 +1,3 @@
-import { MeetingDetailTemplate } from "../../components/templates";
+import { MeetingDetailTemplate } from "../../features/meetings/components";
 
 export const MeetingDetailPage = () => <MeetingDetailTemplate />;
